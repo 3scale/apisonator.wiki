@@ -152,8 +152,8 @@ The keys, separated by its relation with the Apisonator entities are:
 ## Notifications
 
 * notify/aggregator/batch
- * Type: List
- * Description: Contains the Notifications. TODO add more information
+  * Type: List
+  * Description: Contains the Notifications. TODO add more information
 
 ## Transactions
 
