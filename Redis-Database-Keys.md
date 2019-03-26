@@ -121,6 +121,7 @@ The keys, separated by its relation with the Apisonator entities are:
 * alerts/service_id:#{service_id}/app_id:#{app_id}/#{compacted_hour_start}/current_max
   * Type: String
   * Description: TODO
+  * expires in 1 day
 * alerts/service_id:#{service_id}/app_id:#{app_id}/#{discrete_utilization}/already_notified
   * Type: String
   * Description: Set to "1" if the alert happens for the first time in a given #{discrete_utilization} value
