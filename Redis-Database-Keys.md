@@ -68,15 +68,6 @@ The keys, separated by its relation with the Apisonator entities are:
   * Type: String
   * Description: TODO
 
-## User
-
-* service/id:#{service_id}/user_set
-  * Type: Set
-  * Description: Contains the User identifiers of the Service #{service_id}
-* service:#{service_id}/user:#{username}
-  * Type: Hash
-  * Description: Contains the attributes of the username #{username} belonging to the Service #{service_id}
-
 ## Metric
 
 * metric/service_id:#{service_id}/name:#{metric_name}/id"
@@ -165,8 +156,5 @@ The keys, separated by its relation with the Apisonator entities are:
 ## Stats
 
 * stats/service:{#{service_id}}/cinstance:#{app_id}/metric:#{metric_id}/#{period_granularity}:#{start_of_the_period_granularity_compacted}
-  * Type: String
-  * Description: TODO
-* stats/service:{#{service_id}}/uinstance:#{user_id}/metric:#{metric_id}/#{period_granularity}:#{start_of_the_period_granularity_compacted}
   * Type: String
   * Description: TODO
